@@ -1,2 +1,6 @@
 .DS_Store
 .thumbnail
+
+# CV build artifacts (cv.pdf itself IS committed; these intermediates are not)
+build/
+rendercv_output/

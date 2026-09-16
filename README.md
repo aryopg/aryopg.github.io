@@ -10,7 +10,7 @@ Clean URLs come from a directory layout (GitHub Pages serves the folder's `index
 - `index.html` → `aryopg.com/` — home (about, news, selected publications, contact)
 - `publications/index.html` → `aryopg.com/publications` — full list with type filters
 - `cv/index.html` → `aryopg.com/cv` — CV (also offers `cv.pdf` for download)
-- `Nav.dc.html` (root) — shared sidebar, theme toggle, and the easter egg (imported by every page)
+- `Nav.dc.html` (root) — shared sidebar and theme toggle (imported by every page)
 - `support.js` (root) — the runtime that renders the pages (do not edit; see note below)
 
 Shared files (`Nav.dc.html`, `support.js`, `data/`, `cv.pdf`) live at the repo root and are
@@ -33,10 +33,6 @@ any publication marked `selected: true`.
 
 Replace the CV PDF by overwriting `cv.pdf`. Add your photo as `photo.jpg` and point
 the `[ photo ]` placeholder in `index.html` at it.
-
-## Easter egg
-Type `cot` anywhere on the site (or click the faint `cot↵` in the sidebar) to open a
-Chain-of-Thought Faithfulness audit mini-game. Scenarios live in `Nav.dc.html`.
 
 ## Dark mode
 Light/dark toggle in the sidebar; respects the visitor's system preference and

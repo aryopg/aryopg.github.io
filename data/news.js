@@ -5,6 +5,7 @@
 // ============================================================
 
 export const news = [
+  { date: "Sep 2026", text: "Invited talk \u2014 \u201c[Chain-of-Thought Faithfulness of Reasoning Models Varies with Where and How Preference Cues Are Delivered](https://arxiv.org/abs/2608.29464)\u201d at [Faculty.ai](https://faculty.ai/). The preprint is out." },
   { date: "Apr 2026", text: "Presented \u201c[Inverse Scaling in Test-Time Compute](https://arxiv.org/abs/2507.14417)” and \u201c[Hot Mess of AI](https://arxiv.org/abs/2601.23045)\u201d at [ICLR 2026](https://iclr.cc/)." },
   { date: "Mar 2026", text: "Invited talk \u2014 \u201c[Inverse Scaling in Test-Time Compute](https://arxiv.org/abs/2507.14417)” at [MLO Lab@EPFL](https://www.epfl.ch/labs/mlo/)." },
   { date: "Jan 2026", text: "Invited talk  \u2014 \u201c[Inverse Scaling in Test-Time Compute](https://arxiv.org/abs/2507.14417)” at EleutherAI." },

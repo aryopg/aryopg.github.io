@@ -31,7 +31,7 @@ export const site = {
   research: {
     lead: "I study what goes wrong inside LLMs and how to make them reliable enough to trust in high-stakes settings. Specifically:",
     current: [
-      { title: "CoT Faithfulness & Monitoring", blurb: "Whether a model's chain-of-thought is the real reason for its answer (and how to monitor it)." },
+      { title: "CoT Faithfulness & Monitoring", blurb: "Whether a model's chain-of-thought reflects what actually drove its answer (and how to monitor it)." },
       { title: "Robust Evaluation Methods", blurb: "Benchmarks and protocols that demonstrate strong construct validity." },
       { title: "Mechanistic Interpretability", blurb: "Understanding the internal computation that causes model's failure modes." }
     ],

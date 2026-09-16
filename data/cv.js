@@ -6,6 +6,7 @@
 
 export const cv = {
   pdfHref: "/cv.pdf",
+  lastUpdated: "Sep 2026",
 
   education: [
     { school: "University of Edinburgh", href: "https://www.ed.ac.uk", place: "Edinburgh, UK", dates: "Sep 2023 \u2013 Present",
@@ -42,6 +43,7 @@ export const cv = {
 
   // A few representative talks (full list in the PDF).
   talks: [
+    { title: "Chain-of-Thought Faithfulness of Reasoning Models Varies with Where and How Preference Cues Are Delivered", venue: "Faculty.ai", date: "Sep 2026" },
     { title: "Inverse Scaling in Test-Time Compute", venue: "MLO Lab@EPFL", date: "Mar 2026" },
     { title: "Inverse Scaling in Test-Time Compute", venue: "EleutherAI", date: "Jan 2026" },
     { title: "Inverse Scaling in Test-Time Compute", venue: "AI Safety Hub Edinburgh", date: "Sep 2025" },

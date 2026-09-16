@@ -30,7 +30,7 @@
     <div style="max-width:760px">
 
       <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px">
-        <h1 style="font-size:40px;font-weight:700;letter-spacing:-.015em;margin:0;flex:1 1 280px;min-width:260px">Curriculum Vitae</h1>
+        <div style="flex:1 1 280px;min-width:260px"><h1 style="font-size:40px;font-weight:700;letter-spacing:-.015em;margin:0">Curriculum Vitae</h1><sc-if value="{{ hasLastUpdated }}" hint-placeholder-val="{{ true }}"><div style="font-family:'Computer Modern Typewriter',monospace;font-size:13px;color:var(--muted);margin-top:8px">Last updated: {{ lastUpdated }}</div></sc-if></div>
         <a href="{{ pdfHref }}" target="_blank" rel="noopener" style="flex:none;font-family:'Computer Modern Typewriter',monospace;font-size:13px;letter-spacing:.06em;padding:9px 15px;border:2px solid var(--line);color:var(--ink);text-decoration:none;background:var(--paper)" style-hover="background:var(--ink);color:var(--paper)">DOWNLOAD PDF ↓</a>
       </div>
 
@@ -117,6 +117,8 @@ class Component extends DCLogic {
     const skills = c.skills || {};
     return {
       pdfHref: c.pdfHref || '/cv.pdf',
+      lastUpdated: c.lastUpdated || '',
+      hasLastUpdated: !!c.lastUpdated,
       education: (c.education || []).map(e => ({ ...e, hasHref: !!e.href, plain: !e.href })),
       experience: (c.experience || []).map(x => ({ ...x, hasHref: !!x.href, plain: !x.href })),
       talks: c.talks || [],

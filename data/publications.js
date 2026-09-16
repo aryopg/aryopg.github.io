@@ -29,6 +29,12 @@ export const venueLinks = {
 
 export const publications = [
   {
+    title: "Chain-of-Thought Faithfulness of Reasoning Models Varies with Where and How Preference Cues Are Delivered",
+    authors: "Aryo Pradipta Gema, Neel Rajani, Rohit Saxena, Wai-Chung Kwan, Pasquale Minervini",
+    venue: "arXiv preprint", year: 2026, type: "preprint",
+    links: { arxiv: "https://arxiv.org/abs/2608.29464" }
+  },
+  {
     title: "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
     authors: "Wai-Chung Kwan, Aryo Pradipta Gema, Joshua Ong Jun Leang, Pasquale Minervini",
     venue: "arXiv preprint", year: 2026, type: "preprint",

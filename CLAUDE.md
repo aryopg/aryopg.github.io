@@ -40,6 +40,14 @@ There is no build, lint, or test setup. The only workflow is preview + deploy.
   static server resolves the trailing-slash folder URLs the same way GitHub Pages does.)
 - **Deploy:** push to `main` of `aryopg/aryopg.github.io`. Pages source = *Deploy from a
   branch* → `main` / root. Every push auto-publishes.
+- **Regenerate the CV PDF:** `make cv` (runs `scripts/build-cv.mjs`). The downloadable
+  `/cv.pdf` is a **derived artifact** generated from the same single source as the site —
+  `data/cv.js` + `data/publications.js` + `data/site.js` — via RenderCV (`pipx install
+  "rendercv[full]"`). Edit the data files (never `cv.pdf` directly), run `make cv`, commit
+  the regenerated `cv.pdf`. The generator emits `build/cv.yaml` (gitignored) → `rendercv`
+  → copies the PDF to `cv.pdf`. Design is tuned to the site (New Computer Modern, B&W,
+  small-caps ruled section titles). To put more on the CV, expand `cv.js` `talks`/`service`
+  (they're currently abbreviated for the web `/cv` page).
 
 ## Architecture
 
@@ -64,7 +72,7 @@ supports these template directives:
 - `<sc-if value="{{ cond }}">…</sc-if>` — conditional.
 - `<sc-for list="{{ arr }}" as="item">…</sc-for>` — repeat.
 - `<dc-import name="Nav" current="home">` — embed another `.dc.html` component
-  (`Nav.dc.html` is imported by every page for the sidebar/theme toggle/easter egg).
+  (`Nav.dc.html` is imported by every page for the sidebar/theme toggle).
 - `hint-*` attributes (`hint-size`, `hint-placeholder-count`, `hint-placeholder-val`) are
   layout/placeholder hints only — they do not affect runtime output. Keep them when copying.
 
@@ -90,8 +98,7 @@ not the page HTML. Each file documents its entry shape in comments.
   JSON-LD `Person` structured data and per-page SEO/OG meta.
 - `publications/index.html` — full list with type filters.
 - `cv/index.html` — CV; also serves `cv.pdf` for download.
-- `Nav.dc.html` (root) — shared sidebar + theme toggle + the `cot` easter egg (a
-  CoT-faithfulness mini-game; scenarios are defined inline here). Imported by every page via
+- `Nav.dc.html` (root) — shared sidebar + theme toggle. Imported by every page via
   `<dc-import name="Nav">`; fetched from `/Nav.dc.html`.
 
 ## Conventions

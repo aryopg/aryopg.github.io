@@ -136,7 +136,6 @@ The main site shell is a two-column layout:
   - nav links
   - external links
   - theme toggle
-  - CoT easter egg trigger
 
 ### Main Content
 
@@ -279,12 +278,9 @@ Interactions should be small and purposeful:
 - theme toggle
 - expandable research items
 - expandable availability phrase
-- CoT easter egg
 - publication filters
 
 Avoid heavy animations. Existing hover transitions are short and simple.
-
-The CoT easter egg is part of the site personality. Preserve it unless explicitly removed.
 
 ## Data And Content Rules
 

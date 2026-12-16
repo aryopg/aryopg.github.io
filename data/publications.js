@@ -35,15 +35,21 @@ export const publications = [
     links: { arxiv: "https://arxiv.org/abs/2608.29464" }
   },
   {
+    title: "Logit-Contribution Scoring Identifies Non-Literal Retrieval Heads",
+    authors: "Aryo Pradipta Gema, Beatrice Alex, Pasquale Minervini",
+    venue: "NeurIPS", year: 2026, type: "conference",
+    links: { arxiv: "https://arxiv.org/abs/2607.01002" }
+  },
+  {
     title: "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
     authors: "Wai-Chung Kwan, Aryo Pradipta Gema, Joshua Ong Jun Leang, Pasquale Minervini",
-    venue: "arXiv preprint", year: 2026, type: "preprint",
+    venue: "NeurIPS", year: 2026, type: "conference",
     links: { arxiv: "https://arxiv.org/abs/2605.31433" }
   },
   {
     title: "Do Composed Image Retrieval Benchmarks Require Multimodal Composition?",
     authors: "Matteo Attimonelli, Alessandro De Bellis, Aryo Pradipta Gema, ..., Dietmar Jannach, Tommaso Di Noia, Pasquale Minervini",
-    venue: "arXiv preprint", year: 2026, type: "preprint",
+    venue: "NeurIPS", year: 2026, type: "conference",
     links: { arxiv: "https://arxiv.org/abs/2605.14787" }
   },
   {

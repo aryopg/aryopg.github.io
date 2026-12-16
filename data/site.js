@@ -16,8 +16,8 @@ export const site = {
   emailHref: "mailto:aryopg@gmail.com",
 
   // Set to null or empty string to hide the availability banner on the home page.
-  available: "I\u2019m actively looking for a full-time industry position working on AI safety, particularly CoT monitoring and evaluations ([open to relocate*](#availability-details)).",
-  availableMore: "*to the UK, US, or mainland Europe",
+  available: "",
+  availableMore: "",
 
   // Bio paragraphs shown on the home page. Add / edit freely.
   // Inline links use Markdown syntax:  [visible text](https://url)

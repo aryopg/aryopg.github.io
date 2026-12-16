@@ -37,7 +37,7 @@ export const publications = [
   {
     title: "Logit-Contribution Scoring Identifies Non-Literal Retrieval Heads",
     authors: "Aryo Pradipta Gema, Beatrice Alex, Pasquale Minervini",
-    venue: "NeurIPS", year: 2026, type: "conference",
+    venue: "NeurIPS", year: 2026, type: "conference", selected: true,
     links: { arxiv: "https://arxiv.org/abs/2607.01002" }
   },
   {
